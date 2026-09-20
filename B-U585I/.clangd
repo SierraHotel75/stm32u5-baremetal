@@ -1,0 +1,7 @@
+CompileFlags:
+  Add:
+    - -I../STM32CubeU5/Drivers/CMSIS/Device/ST/STM32U5xx/Include
+    - -I../STM32CubeU5/Drivers/CMSIS/Include
+    - -I../STM32CubeU5/Drivers/CMSIS/Core/Include
+    - -IInc
+    - -DSTM32U585xx

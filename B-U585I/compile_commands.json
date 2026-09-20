@@ -1,0 +1,19 @@
+[
+  {
+    "directory": "D:/Code Projects/STM32/B-U585I",
+    "file": "D:/Code Projects/STM32/B-U585I/Src/main.c",
+    "arguments": [
+      "clang",
+      "-c",
+      "-DSTM32U585xx",
+      "-target",
+      "arm-none-eabi",
+      "-mcpu=cortex-m33",
+      "-ID:/Code Projects/STM32/B-U585I/Inc",
+      "-ID:/Code Projects/STM32/STM32CubeU5/Drivers/CMSIS/Device/ST/STM32U5xx/Include",
+      "-ID:/Code Projects/STM32/STM32CubeU5/Drivers/CMSIS/Include",
+      "-ID:/Code Projects/STM32/STM32CubeU5/Drivers/CMSIS/Core/Include",
+      "D:/Code Projects/STM32/B-U585I/Src/main.c"
+    ]
+  }
+]

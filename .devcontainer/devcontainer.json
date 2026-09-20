@@ -1,0 +1,12 @@
+{
+    "name": "STM32 Bare-Metal Development",
+    "image": "mcr.microsoft.com/devcontainers/universal:latest",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "llvm-vs-code-extensions.vscode-clangd"
+            ]
+        }
+    },
+    "postCreateCommand": "sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi gdb-multiarch"
+}
