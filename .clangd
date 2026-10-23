@@ -3,5 +3,6 @@ CompileFlags:
     - -IDrivers/CMSIS/Device/ST/STM32U5xx/Include
     - -IDrivers/CMSIS/Include
     - -IDrivers/CMSIS/Core/Include
-    - -IB-U585I/Inc
     - -DSTM32U585xx
+    - --target=arm-none-eabi
+    - -mcpu=cortex-m33
